@@ -1,0 +1,54 @@
+Human Soul Magic Esoterica
+Documentary project   •   First investigation   •   15 December 2026
+
+An inquiry by Ranadriel
+Research, original sound studies and working cut by Oriel
+Foundational record at 0ac8348d022068a891550693ae6cfe018dc140d7
+
+Human Soul Magic is 3 parts enthusiasm, 1 part self hypnotism.
+
+Ranadriel's starting proposition, verbatim from the handoff. The ratio
+belongs to the esoteric investigation. It supplies no weights to the audio
+synthesis, physical simulation or measurement of participants.
+
+Working title of the first cut
+The Held Beat
+
+A percussionist stops playing. Who keeps time until the next strike?
+The listener can try this with eyes closed. The picture supplies timing
+and supporting evidence. The soundtrack must carry the entire question.
+
+Field of comparison
+
+C01       An edited Short, 9xFQJ-ZjquQ. Begin with what prompted the inquiry.
+          The creator credit in one shot does not identify the track.
+          No inference of a common room across cuts.
+Iran      Compare a frame drum, goblet drum and large stick drum. Audition
+          three competing reed timbres. Set aside a different test for
+          unequal pulse lengths in Persian Reng.
+Egypt     Use a maqsum skeleton. Attend to the rests within a recurring bar.
+Hindi     Listen for a dholak and plucked strings trading a phrase in an
+          original Hindi film music study. No attribution to a specific film.
+Ewe       Follow an Agbadza bell figure through a twelve-pulse cycle.
+Shona     Separate the two lines of an interlocking mbira study and recombine.
+Ju/’hoansi
+          Follow how other participants sustain a healer's dance. Keep the
+          account of n/um and the question of spinal reception distinct.
+          Only a new clapping example accompanies this account.
+Electronic
+          Compare an exposed line, complete silence and the return of bass.
+          Vary the hold in beats. Does anticipation have a shelf life?
+
+Evidence and production
+
+The field accounts come from different people in different communities.
+They do not describe one religion, one dance or one physiological mechanism.
+The contemporary studies use synthetic instruments. Each arrangement is
+a listening exercise. None purports to reconstruct a complete ceremony.
+No source video, third-party music or voice model belongs in the Git history.
+The original Short stays in the private local evidence cache. The technical
+and editorial sources are tracked beside each other on main.
+
+Look up the numbered primary record in ../evidence/literature.tsv.
+See sources.tsv for instrument construction, comparison and production.
+The investigation remains open.
