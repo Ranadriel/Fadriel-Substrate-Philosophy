@@ -1,0 +1,64 @@
+C01   Madara Dusal   Cameraman tried so hard 😩💔
+https://youtube.com/shorts/9xFQJ-ZjquQ
+Inspected 2026-12-15 by Oriel. Time in seconds from each decoded stream.
+Public metadata rounds duration to 39 s. No artist or track in the fields retrieved.
+The caption check yielded no usable transcript. No media or comments in Git.
+
+Provenance
+Ranadriel reports hip movements changing with musical turns during filming.
+The account stands as the initial observation. The following is an independent
+inspection of the posted edit. It cannot establish an involuntary response.
+
+0, 5, 10.5–12 and 20   Seated players in a dark studio. Frame drums with
+patterned heads, and goblet-shaped drums in front. Visible hivaranjbar_official
+credit. At 10 and 12.5 a man is at a tripod against a pale wall with posters.
+At 13.0 his hands are near the camera. At 13.5 one is withdrawing. At 14
+his hands are raised, at 15 both arms are up and his knees bent. At 25 a
+foot is lifted, at 30 his arms extend to the sides, at 35 he is at the camera.
+These are sampled poses. The shots alternate. Neither a shared chamber nor
+the soundtrack heard by the man follows from this edit. Staging is unresolved.
+
+Lead   https://www.youtube.com/@hivaranjbar425
+The channel description links Hiva Ranjbar to Hizhan. Locate the original
+hivaranjbar_official post by drum design, front row and studio geometry.
+Require continuous matching musical phrases and credits. Check for dubbing
+by comparing attack sequences across edits. The creator credit alone cannot
+identify the piece, region, meter or personnel. No verified title emerged
+from the public metadata or sampled comments.
+
+Audio observation   recurrence.csv
+38.47548 s. Positive increases in log spectral magnitude summed over frequency,
+40 ms windows every 5 ms. Autocorrelation after mean removal divided by
+zero-lag energy, without overlap compensation. Rank local maxima 0.1–2 s,
+minimum separation 60 ms. Band upper bounds exclusive. Whole track includes
+the last 2.48 s omitted from the equal-window comparison.
+Broadband maxima at 1010, 505, 250 and 755 ms. The 1010 ms correlation
+changes from .736 to .665 to .294 in successive 12 s windows. Below 250 Hz
+the full-track leader is 505 ms (.190), and the last window favors 155 ms.
+Do not equate these spectral changes with measured bass drum strikes.
+
+Grid check   grid.csv
+If two pulses occupy roughly 1.01 s, 119 per minute is a convenient rounded
+candidate. Test 120/119 s and nearby periods. For unweighted flux peaks
+at times t, compute |mean(exp(2 pi i k t / period))|. This measures alignment
+to any phase of k equal slots. The 8-slot result at 119 is .441, .476, .425
+versus .125, .081, .073 for 6. Twelve slots also score .446 early. Harmonics,
+threshold selection, overlapping instruments and unequal subdivisions can
+all change the ranking. This exploratory comparison cannot decide meter.
+The first window's 380 and 630 ms peaks sum to 1010 ms and approximate
+3:5. Lag peaks have no ordering. Test whether these actually form successive
+pulses before invoking Reng elasticity. A regular eight-slot pattern with
+accents three and five slots apart could produce the same pair.
+
+Motion observation   motion.csv
+25–31 s, 180 frames. Track a broad dark region below a white shirt in a
+fixed crop. Coordinates increase downward. At threshold 75, an edge at
+643 px at 25 s moves to 694 at 25.5, 626 at 27 and 681 at 27.5.
+A linear detrend and sinusoidal scan from .5 to 4 Hz peaks near 1 Hz at
+all three thresholds. At 75, correlation one second apart is only .223.
+Higher thresholds sometimes hit the crop boundary. Arms, tripod, camera
+motion and perspective confound this proxy. Six seconds affords only about
+1/6 Hz resolution despite a finer scan grid. Proximity to the soundtrack's
+recurrence warrants further annotation. It establishes neither phase locking
+nor a pathway. Next mark independent landmarks relative to the tripod, mask
+occlusions and cuts, and compare held-out timing against shifted audio.

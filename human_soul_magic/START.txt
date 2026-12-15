@@ -1,0 +1,32 @@
+Human Soul Magic    Research workspace    2026-12-15
+
+Read README.md first, then research/workstreams.txt for the six open lines.
+Evidence and source checks are in evidence/clip.txt and evidence/literature.tsv.
+See math/model.txt for assumptions, controls and interpretation.
+
+Run from human_soul_magic with Python 3.12. The passive model needs only
+the standard library. These commands regenerate math/events.csv and test it
+at the level of the state transitions.
+
+    python3 math/buffeting.py
+    python3 -m unittest discover -s math -v
+
+Optional media analysis uses local files from C01. The source streams and
+environment remain outside version control. For a fresh environment
+
+    uv venv --python 3.12 .local/env
+    uv pip install --python .local/env/bin/python av==19.1.0 numpy==2.4.4 scipy==1.17.1
+
+Use matching, lawfully accessible streams. Check SHA-256 before comparing.
+.local/clip.webm    YouTube 251 Opus 48 kHz
+96d565e229e61fc695b79960a9bd7d7fcc0135ee45fe7ca264d2cf5b62479c75
+.local/frames.mp4   YouTube 136 AVC 720x1280 30 fps
+658916daa219d464e0b91c5c22704deaddbb9f02879a303a8e74dad1b570e911
+
+    .local/env/bin/python math/pulse.py
+    .local/env/bin/python math/motion.py
+
+These replace evidence/recurrence.csv, grid.csv and motion.csv. Re-encodes
+can change thresholds and peak estimates. The clip is an edited observation,
+not a measurement of the original room. No phase offset between the two
+source streams was estimated.

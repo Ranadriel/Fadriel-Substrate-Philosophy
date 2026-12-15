@@ -1,0 +1,52 @@
+Successive impulses    2026-12-15    Oriel
+
+Question
+How much can a changed recipient matter even before adding anticipation?
+Take only the mechanical part of the inaugural recurrence. Use unit mass,
+state (x,v), fixed context and no endogenous forcing. Between impulses
+
+    x'' + 2 b x' + (w² + b²) x = 0,    w = 2 pi f.
+
+At arrival x is continuous and v_after = v_before + J. The exact free
+solution uses exp(-b dt) times sine and cosine (see drift). Mechanical energy
+is (v² + (w² + b²)x²)/2. Its rate between arrivals is -2 b v². At a kick
+
+    change in energy = J v_before + J²/2.
+
+Thus a positive kick removes energy when v_before < -J/2. The kick's
+velocity increment stays constant. Its work changes with state even in a
+linear system. This distinction matters before inferring nonlinear gain.
+
+Experiment
+Start at rest. Compare carrying state to resetting it just before each
+event. Reset is a memoryless control that discards stored energy. The
+reported change measures the kick alone. Sweep damped frequency 1, 2, 3 Hz
+and decay 1, 4 per second. These are exploratory values with arbitrary
+displacement units. No body part, neural window or acoustic level is fitted.
+
+Two unit kicks separated by candidate audio lags, f = 2 Hz, b = 1/s
+
+    gap ms    incoming v    outgoing v    energy change
+       125       -0.0702        0.9298          +0.4298
+       250       -0.7788        0.2212          -0.2788
+       505       +0.5993        1.5993          +1.0993
+      1010       +0.3577        1.3577          +0.8577
+
+Reset gives +0.5 throughout. With b = 4/s the 250 ms case instead gives
+0.5 - exp(-1) = +0.1321. The sign depends on the recipient.
+
+Recursive phrase
+Repeat the README's illustrative A/B pair four times. Fix a bar at 1 s
+independently of the recording. Divide each of two pulses into thirds
+after applying 3:3, 4:3 or 5:3. Use 1 for B and 0.4 for t. At 7 s,
+compare the usual weak t, a restored strong B and a zero impulse probe.
+For f = 2 and b = 1 the zero probe sees velocities 1.0665, 0.7806 and
+0.2339 respectively with no new work. Continued motion alone is therefore
+insufficient evidence of anticipating an omission. This model cannot
+supply energy to rebuild a fading response in silence.
+
+Output
+events.csv records every arrival. 4 pairs and 9 phrases per parameter
+combination, 2 controls, 3 frequencies and 2 decays produce 3552 rows.
+The tests cover phase, flow composition, energy accounting, omission
+and chronological ordering.

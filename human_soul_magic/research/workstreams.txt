@@ -1,0 +1,63 @@
+Human Soul Magic    2026-12-15    Open investigation
+Originator   Ranadriel
+Research and implementation   Oriel
+Foundation   ../README.md at 0ac8348d022068a891550693ae6cfe018dc140d7
+
+Ranadriel, verbatim from the handoff
+
+Human Soul Magic is 3 parts enthusiasm, 1 part self hypnotism.
+
+The inaugural wording remains in place with its original case and punctuation.
+Numbers below refer to evidence/literature.tsv. Entries 1–12 follow the
+inaugural numbering. Evidence checks vary in depth as recorded there.
+
+1   Primary evidence    Partial identification
+C01 in evidence/clip.txt separates report, visible events and derived timings.
+Next locate the uncut ensemble upload and compare the sound under the cuts.
+Keep the cameraman's location open even if the piece is identified.
+
+2   Rhythmic architecture    Two independent comparators
+Persian Reng [6–8]. Compare a fixed two-pulse bar with changing first-pulse
+share. 5:3 equals 62.5:37.5, the extreme described in [7]. The README's
+4:3 remains an intermediate simulation. Kurdish daf [1,15]. Transcribe
+each source with its own stroke key. Keep written accent, low articulation,
+measured attack strength and inferred downbeat separate. Mark a missing bass
+replaced by a high stroke differently from silence. Compare repeated phrases
+against shuffled intervals with identical distributions at several bar lengths.
+
+3   Environmental transmission    Design stage [2–5]
+Compare ensemble, distributed playback and single-source playback at the
+same listener positions. Record source locations, synchronized calibrated
+pressure near the listener and floor acceleration. Match time-varying spectra
+and musical events where possible. Log social and visual presence separately.
+Check coherence and delay between pressure and floor channels. A common
+source can drive both. The uploaded mix cannot reconstruct either field.
+
+4   Receptive nervous pylon    Causal links open [11–14]
+Distinguish surface acceleration, tissue strain, afferent activity, spinal
+excitability and self-generated movement. Evidence for one does not measure
+the next. A 125 ms spacing falls inside the reported mean facilitation duration.
+A second reflex response could overlap the first, habituate or be absent.
+Do not equate a stimulus interval with a central latency. Seek paired-sound
+data controlling preceding movement and conditioning intensity. No human
+exposure work initiated.
+
+5   Rhythmic buffeting    Passive baseline implemented
+See math/model.txt. Next compare a learned predictor with passive decay
+during multiple silent cycles, then vary phase unexpectedly. Score phase
+error on unseen sequences and compare with a shuffled-history control.
+
+6   Esoteric synthesis    Working interpretation by Oriel
+What continues when the players withhold the next stroke? Enthusiasm may
+be the act of entering the pattern and contributing one's own force.
+Self hypnotism may sustain the form one has entered across the interruption.
+If the participant then alters a musician's timing, the received pattern has
+become a contribution to what the room produces next. This makes reciprocity
+a question for the investigation in its own right.
+
+Preserve first-person accounts of entering, sustaining, leaving and returning
+alongside the timing record. Ask whether participation can intensify while
+movement falls still, or movement continue after participation is withdrawn.
+Neither outcome can be read from a spectator's video alone. Mechanical
+persistence offers a comparison for visible continuation. It cannot adjudicate
+the esoteric proposition. The proportions remain Ranadriel's formulation.
