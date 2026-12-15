@@ -154,10 +154,17 @@ function makeVoices(rate = 48000) {
     // Large head and offset lower after-ring. The lower mode is allowed
     // to bloom behind the stick, rather than peaking with the attack.
     const tail = kind === 'short' ? 0.55 : 1;
+    // The recurring C01 low end lags the rim transients. This stagger
+    // represents a second sound in the mix, not acoustic propagation.
+    if (kind === 'bloom') {
+      const bass = buffer(0.77);
+      mode(bass, 57.9 * tune, 2.15, 0.127, 0.05, 0.018, 0.053);
+      add(y, bass, 0.088);
+    }
     bank(
       y,
       [
-        [57.9, 2.4, 0.127 * tail, 0.059, 0.022, 0.071],
+        [57.9, kind === 'bloom' ? 0 : 2.4, 0.127 * tail, 0.059, 0.022, 0.071],
         [92, 0.79, 0.09 * tail, 0.2, 0.016, 0.003],
         [132, 0.5, 0.054, 0.13],
         [201, 0.38, 0.061, 0.055],
@@ -420,8 +427,8 @@ function makeVoices(rate = 48000) {
   function electronic(id, hz, dur, rng) {
     if (id === 'kick') {
       const y = buffer(0.68);
-      mode(y, 54, 0.95, 0.149, 2.9, 0.022, 0.00068);
-      mode(y, 106, 0.24, 0.086, 1.36, 0.02);
+      mode(y, 54 * hz, 0.95, 0.149, 2.9, 0.022, 0.00068);
+      mode(y, 106 * hz, 0.24, 0.086, 1.36, 0.02);
       spray(y, rng, 0, 2560, 1.5, 1.46, 0.006);
       return y;
     }

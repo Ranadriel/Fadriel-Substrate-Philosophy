@@ -45,6 +45,37 @@ function makeAudioTools() {
     }
     return { peak, rms: Math.sqrt(sum / y.length) };
   }
-  return { wav, summary };
+  // Smooth crossover approximations for listening. The next band is the
+  // difference between adjacent lowpasses, so unity summation restores
+  // the input. Apply forward and backward to avoid a causal time shift.
+  function lowpass(samples, hz, rate = 48000) {
+    const a = Math.tan((Math.PI * hz) / rate),
+      b = 1 / (1 + Math.SQRT2 * a + a * a);
+    const b0 = a * a * b,
+      a1 = 2 * (a * a - 1) * b,
+      a2 = (1 - Math.SQRT2 * a + a * a) * b;
+    const y = samples.slice();
+    for (const forward of [true, false]) {
+      let z1 = 0,
+        z2 = 0;
+      for (let i = 0; i < y.length; i++) {
+        const j = forward ? i : y.length - i - 1,
+          x = y[j],
+          v = x * b0 + z1;
+        z1 = 2 * b0 * x - a1 * v + z2;
+        z2 = b0 * x - a2 * v;
+        y[j] = v;
+      }
+    }
+    return y;
+  }
+  function splitBands(samples, rate = 48000) {
+    const bands = [130, 480, 2400].map((f) => lowpass(samples, f, rate));
+    bands.push(samples.slice());
+    for (let i = bands.length - 1; i > 0; i--)
+      for (let j = 0; j < samples.length; j++) bands[i][j] -= bands[i - 1][j];
+    return bands;
+  }
+  return { wav, summary, lowpass, splitBands };
 }
 if (typeof module !== 'undefined') module.exports = makeAudioTools;

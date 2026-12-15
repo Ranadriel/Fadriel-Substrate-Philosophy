@@ -51,3 +51,47 @@ timing and level, with first accents anchored. The short feedback network
 is a listening effect and does not simulate the measured room or a human.
 The final gain curve is fixed across changes to the hold. It caps sample
 peaks below 0.89 full scale. Export is 48,000 Hz stereo 16-bit PCM.
+
+Listening desk
+
+Open ensemble/index.html in a current desktop browser. All four DSP source
+files and the desk are local. Playback starts on request. Press the triangle
+by an instrument to preview it, M to mute or S to solo. Solo can audition a
+currently silent reed at unity. Faders are relative gain, not percentages
+of a measured orchestral contribution. Reset study recalls the default.
+Click the waveform or use the keyboard seek slider. Hear the hold starts
+four beats before the first interval. Loop passage also includes four beats
+after the last interval. Save WAV renders the entire current synthesized
+mix. Monitor volume only affects listening. Save settings captures the
+audible levels, folding in mutes and solo.
+
+T records a tap on the local playback clock. The CSV reports signed distance
+to the nearest modeled pulse including expected but omitted ones. A negative
+number means ahead of the grid. It includes device and input timing error.
+Visual cues, edits, looping, practice and prior knowledge all matter.
+This is personal observation, without a physiological interpretation.
+No microphone, account, network, telemetry or server is required.
+
+    python3 ensemble/pack.py
+
+This builds .local/ensemble/The Held Beat.html with all scripts inline.
+It contains no reference audio. To create the additional private desk for
+the same cached C01 recording, in the documentary environment run
+
+    node ensemble/bounce.cjs c01
+    .local/studio/bin/python ensemble/compare.py
+    python3 ensemble/pack.py --private
+
+Private listening desk.html is for local use only. The additional modes
+are Contour, the default score filtered with the source's band levels, and
+Source, the level-matched original. Both play from the same absolute time
+if the score is unchanged. They have fixed timings even when the generated
+piece is edited. They are never included in a mix export. The additional
+band controls are complementary filters with approximate crossovers, not
+isolated players. Switching back to the ensemble re-enables synthesis.
+See ../research/resynthesis.txt for measurement limits.
+
+Optional browser regression test, with Playwright and its headless Chromium
+installed inside the project
+
+    PLAYWRIGHT_BROWSERS_PATH=$PWD/.local/qa/browsers .local/studio/bin/python ensemble/check_desk.py

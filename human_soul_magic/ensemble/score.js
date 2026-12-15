@@ -319,7 +319,7 @@ function createScores() {
         const rolling = stage === 4,
           end = stage === 5;
         const low = [0.78, 0.63, 0.6, 0.58, 0.44, 0.44][stage] * (strong ? 1 : 0.87);
-        hit(0, k, end ? 'short' : 'low', low * (rolling ? 1 - (0.3 * k) / len : 1));
+        hit(0, k, end ? 'short' : 'bloom', low * (rolling ? 1 - (0.3 * k) / len : 1));
         hit(1, k, 'low', stage === 0 ? 0.55 : 0.42);
         hit(1, k + 0.5, strong ? 'rim' : 'slap', strong ? 0.48 : 0.54);
         if ((k % 2 === 0) !== (stage === 0)) hit(1, k + 0.75, 'rim', 0.31);

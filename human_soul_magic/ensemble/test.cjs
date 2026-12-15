@@ -101,3 +101,13 @@ test('Config validation, isolation, mute and deterministic rebuild', () => {
     e.render({ ...cfg, seed: 42 }).stems[0].slice(0, 20000),
   );
 });
+test('Four complementary audition bands reconstruct the input at unity', () => {
+  const y = require('./voices.js')().voice('daf', 'low');
+  const { splitBands } = require('./audio.js')();
+  const bands = splitBands(y);
+  assert(bands.every((a) => summary(a).rms > 0.001));
+  let error = 0;
+  for (let i = 0; i < y.length; i++)
+    error = Math.max(error, Math.abs(bands.reduce((s, v) => s + v[i], 0) - y[i]));
+  assert(error < 1e-6);
+});

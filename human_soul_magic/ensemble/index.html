@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>The Held Beat  •  Human Soul Magic Esoterica</title>
+<link rel="stylesheet" href="desk.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="identity">
+      <svg viewBox="0 0 56 50" aria-hidden="true"><circle cx="26" cy="25" r="22"/><circle cx="26" cy="25" r="17"/>
+        <path class="stroke" d="M2 25H14L17 20 20 32 24 11 28 39 31 16 35 30 38 25H54"/></svg>
+      <div>Human Soul Magic Esoterica <span class="sep">/</span> <span>Sound studies</span></div>
+    </div>
+    <div class="actions">
+      <button class="plain" id="restore">Load settings</button>
+      <input type="file" id="settingsFile" accept=".json" hidden>
+      <button class="plain" id="save">Save settings</button>
+      <button id="export" class="bright" disabled><span aria-hidden="true">↓</span> Save WAV</button>
+    </div>
+  </header>
+  <section class="top">
+    <div><h1>The Held Beat</h1><div id="tagline">Eight arrangements for listening to the space between strikes.</div></div>
+    <label class="selectWrap">Listening study<select id="piece"></select></label>
+  </section>
+
+  <section class="deck" aria-label="Playback and waveform">
+    <div class="strip">
+      <div class="transport">
+        <button class="play" disabled id="play" aria-label="Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M6 3 L21 12 L6 21Z"/></svg>
+        </button>
+        <button class="square" id="back" aria-label="Return to start" title="Return to start">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5V19M19 6L9 12L19 18Z"/></svg>
+        </button>
+        <div class="time"><strong id="clock">0:00.00</strong><span id="total"></span></div>
+      </div>
+      <div class="choices" id="compare" hidden aria-label="Synchronized audition">
+        <button data-mode="score" aria-pressed="true">Ensemble</button>
+        <button data-mode="guided" aria-pressed="false">Contour</button>
+        <button data-mode="source" aria-pressed="false">Source</button>
+      </div>
+      <label class="volume">Monitor<input type="range" id="volume" min="0" max="100" value="66" aria-label="Monitor volume"></label>
+    </div>
+    <div id="waveWrap">
+      <canvas id="wave" role="img" aria-label="Stereo mix and low band, with hold intervals shaded"></canvas>
+      <div id="cursor"></div>
+      <input id="seek" type="range" min="0" max="1" step=".001" value="0" aria-label="Seek through the study">
+    </div>
+    <div class="below">
+      <div class="legend"><span>Mix</span><span>Below 130 Hz</span><span id="current">Opening</span></div>
+      <div class="transport">
+        <button id="jump">Hear the hold</button>
+        <button id="loop" aria-pressed="false"><span aria-hidden="true">↻</span> Loop passage</button>
+        <button id="reset" class="plain">Reset study</button>
+      </div>
+    </div>
+    <div class="bands" hidden>
+      <span>Audition bands</span>
+      <button data-band="0" aria-pressed="true">Below 130 Hz</button>
+      <button data-band="1" aria-pressed="true">130–480 Hz</button>
+      <button data-band="2" aria-pressed="true">480 Hz–2.4 kHz</button>
+      <button data-band="3" aria-pressed="true">Above 2.4 kHz</button>
+      <button id="bandAll" class="plain">All on</button>
+    </div>
+    <div class="meta"><span id="status" role="status">Building instruments…</span><span id="details"></span></div>
+  </section>
+  <section class="workspace">
+    <div>
+      <div class="heading"><h2>Players</h2><button id="unmute" class="plain">Restore mix</button></div>
+      <div id="players"></div>
+      <div id="sheet" class="sheet">
+        <div class="heading"><h2>Accent pattern</h2><span id="meter"></span></div>
+        <div id="grid"></div>
+        <p>Press a slot to accent, omit or soften its existing notes. The hold stays unchanged.</p>
+      </div>
+    </div>
+    <div class="right">
+      <div class="heading"><h2>The hold</h2><span id="measure"></span></div>
+      <div class="choices modes" aria-label="What plays in the hold">
+        <button data-hold="line" aria-pressed="true">Keep a line</button>
+        <button data-hold="air" aria-pressed="false">Silence</button>
+        <button data-hold="drive" aria-pressed="false">Keep tempo</button>
+      </div>
+      <div id="holdHint"></div>
+      <div id="sliders"></div>
+      <details id="advanced">
+        <summary>Tuning, timing &amp; room</summary>
+        <div id="extras"></div>
+      </details>
+    </div>
+  </section>
+
+  <details class="taps">
+    <summary>Tap along and compare your timing</summary>
+    <div class="tapbox">
+      <button id="tap" class="bright">Tap <kbd>T</kbd></button><div><strong id="tapValue">No taps yet</strong><p id="tapDetail">Play the study and tap when you feel the beat. Input and speaker delays are uncalibrated.</p></div>
+      <button id="saveTaps" disabled>Save CSV</button><button class="plain" id="clearTaps">Clear</button>
+    </div>
+  </details>
+  <footer>
+    <p id="info"></p>
+    <p><b>Ranadriel</b> · Original inquiry &nbsp; / &nbsp; <b>Oriel</b> · Sound studies<br>
+    Synthetic instruments · 48 kHz · Works offline</p>
+  </footer>
+</main>
+<script src="voices.js"></script>
+<script src="score.js"></script>
+<script src="render.js"></script>
+<script src="audio.js"></script>
+<!-- PRIVATE_LISTENING_DATA -->
+<script src="desk.js"></script>
+</body>
+</html>
