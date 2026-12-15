@@ -1,0 +1,40 @@
+C01    25–31 seconds    Oriel    2026-12-15
+Ranadriel's question, verbatim
+
+visualize the effects on the human, along with wave forms. and point out at distinct sections that "convey a intent command" via nervous system feedback tendancies
+
+The movement words below are proposed readings of gestures. We have
+no report of the dancer's intentions and no neural signal. Times refer
+to separate streams of an edited Short with unknown relative delay.
+These examples were chosen after inspection and are exploratory.
+
+A   Rise    26.745 s
+Largest positive spectral flux in this window. The dark clothing edge
+at threshold 75 is at 702 px at 26.667, 699 at 26.700 and 693 at 26.733.
+The rise is already apparent by the landmark. A foot is lifted at 27.00.
+Beat prediction could help initiate the movement. No reaction latency
+can be calculated from this pairing.
+
+B   Settle    27.005 s
+A second peak falls near the highest edge position (626 px at 27.00).
+By 27.20 the foot appears down and the arms spread. Contact and position
+feedback could correct balance. Descent after a lift is also mechanically
+expected. A distinct command is unnecessary to explain that reversal.
+
+C   Repeat    29.775 s
+The edge reaches 659 px twice at 29.333 and 29.833. Their 500 ms gap
+resembles the audio's 505 ms recurrence. The selected audio landmark in
+this pair of rises is near the second crest. Two crests cannot establish
+entrainment. Test other segments against random shifts and a passive model.
+
+Reproduce with .local/env/bin/python math/cues.py and math/motion.py
+from human_soul_magic. In evidence/cues.csv each min/max spans 5 ms
+starting at the listed time. Flux uses the pulse.py convention of a
+40 ms Hann window centered at that time compared with 5 ms earlier.
+Peak separation is constrained to at least 125 ms by the detector.
+Motion comes from edge75_px in evidence/motion.csv, in image coordinates.
+This proxy can move with clothing, viewpoint or occlusion.
+
+Background for hypotheses
+https://pubmed.ncbi.nlm.nih.gov/33353800/   Motor prediction of beat timing
+https://pubmed.ncbi.nlm.nih.gov/23073629/   Proprioceptive senses
