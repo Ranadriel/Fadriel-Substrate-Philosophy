@@ -52,3 +52,67 @@ and editorial sources are tracked beside each other on main.
 Look up the numbered primary record in ../evidence/literature.tsv.
 See sources.tsv for instrument construction, comparison and production.
 The investigation remains open.
+
+First working cut    6 minutes 31 seconds
+screening/The-Held-Beat.mp3   Audio edition
+screening/The-Held-Beat.mp4   Captioned waveform edition, 720p
+screening/The-Held-Beat.srt   Separate text timings, estimated within lines
+
+00:00   Tap through a break
+00:18   Ranadriel's proposition
+00:39   The cameraman and the cut between rooms
+01:02   Four rounds, followed by a line over a missing bass
+02:00   The second push and the receptive nervous pylon
+02:43   Persian Reng
+03:15   Egyptian maqsum
+03:37   Hindi film music
+04:00   Ewe bell and claps
+04:24   Shona interlock and ancestral address
+04:55   Ju/’hoansi healing accounts
+05:26   The shelf life of silence
+05:44   Matched listening comparison
+06:13   Return and coda
+
+The circular ornament follows peak level at its center. Its outer dots
+count the four rounds and mark the idealized Reng, maqsum and bell grids
+during those examples. The waveform shows peak magnitude across the two
+master channels in successive 1/120 s windows, displayed with a power
+curve. No body sensor data enter this graphic. The figures for the original
+bass decline are from the separate source analysis, not this mix.
+See research/rounds.txt, research/resynthesis.txt, research/ceremony.txt,
+evidence/literature.tsv entries 7, 11, 12 and 16–19, and math/model.txt
+one directory up. The oscillator's work is in arbitrary model units.
+
+The final comparison uses a four-beat break and an eight-beat break at
+119 BPM. The second adds 96,807 silent sample frames to the first at 48 kHz.
+The exact comparison applies before lossy encoding. The order is fixed.
+The earlier high-line example retains a short initial strike on both passes.
+It compares two arrangements with equal wait times.
+
+Narration is synthesized with Kokoro af_heart. English readings of names
+are provisional. The script is Oriel's editorial draft, with Ranadriel's
+foundational sentence preserved. No live participants were recorded.
+For a future production, invite speakers and musicians to review names,
+phrasing, performance practice and the context of ceremonial testimony.
+
+Rebuild from human_soul_magic with Node 22, Liberation Serif, DejaVu Sans
+and DejaVu Sans Mono in the Linux paths specified in picture.py.
+
+    uv venv --python 3.12 .local/studio
+    uv pip install --python .local/studio/bin/python kokoro-onnx==0.6.1 numpy==2.5.5 scipy==1.18.1 pyloudnorm==0.2.0 imageio-ffmpeg==0.8.2 pillow==13.0.0
+    mkdir -p .local/narration
+
+Use these two assets in .local/narration from
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1
+SHA-256
+beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a  kokoro-v1.0.onnx
+bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+
+    node ensemble/bounce.cjs all .local/ensemble --stems
+    .local/studio/bin/python documentary/voice.py
+    .local/studio/bin/python documentary/cut.py
+    .local/studio/bin/python documentary/picture.py
+    .local/studio/bin/python documentary/check.py
+
+Intermediate files stay in .local. The master WAV and edit list are in
+.local/film. Rebuild the voice cache if changing the model or its settings.

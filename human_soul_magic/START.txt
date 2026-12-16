@@ -30,3 +30,9 @@ These replace evidence/recurrence.csv, grid.csv and motion.csv. Re-encodes
 can change thresholds and peak estimates. The clip is an edited observation,
 not a measurement of the original room. No phase offset between the two
 source streams was estimated.
+
+First screening    Human Soul Magic Esoterica    The Held Beat
+Listen to documentary/screening/The-Held-Beat.mp3 or watch the captioned
+MP4 beside it. Jump to 05:44 for the pause comparison. For the playable
+instruments, open ensemble/index.html locally. See ensemble/NOTES.txt and
+documentary/PROJECT.txt for the controls, sources and build instructions.
