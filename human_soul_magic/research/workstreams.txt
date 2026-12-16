@@ -70,3 +70,7 @@ compare it with research/rounds.txt. The eight arrangements in ensemble/
 are reproducible studies. The two closing breaks share all their audio
 outside the added interval. A fixed order invites learning. Compare
 both orders before drawing conclusions about a pause's shelf life.
+
+2026-12-16    Interpretive satire    See research/avatar-of-movement.txt.
+Compare the camera and the glass as two ways of showing movement.
+Keep performed gestures separate from reports of spontaneous movement.
