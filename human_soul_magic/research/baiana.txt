@@ -40,3 +40,27 @@ the others' intent alongside that record.
 Source for the arrangement and its link to Maria do Carmo Barbosa de Melo
 and the Baianas Mensageiras de Santa Luzia in Alagoas
 https://www.abramus.org.br/noticias/29269/conteudo-exclusivo-o-mundo-danca-baiana/
+
+The stage as an instrument played with the feet    15 December 2026
+Proposal by Ranadriel. Acoustic interpretation and test by Oriel.
+
+The dancers supply the strikes. The stage can contribute its own tone.
+If there is a cavity beneath the deck, the moving floor and the air below
+can interact. Some frequencies can stand out while others diminish.
+A hollow space is one possible contributor to the sound of the steps.
+The TUCA venue record gives stage dimensions but leaves the construction
+under the dancers unresolved. The stage model below concerns instrument
+excitation and does not identify what was recorded at TUCA.
+
+A listening test for the documentary
+Strike the same panel at the same spot with the same measured impulse.
+Keep its supports fixed. Compare a vented space beneath it with an enclosed
+one using a removable side panel that does not touch the playing surface.
+Record the floor vibration and airborne sound together. Which pitches
+linger after the strike? Now repeat at the next dancer's position.
+Listen to both takes before revealing the space beneath the floor.
+
+PUC-SP venue inventory, 2005–06, main stage
+https://www.pucsp.br/sites/default/files/download/cpa/VOLUME_IV_INTEGRAL_cmp.pdf#page=114
+Acoustic properties of a cavity backed stage floor, a theoretical model
+https://www.sciencedirect.com/science/article/pii/S0003682X98000401
